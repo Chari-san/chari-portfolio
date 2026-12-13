@@ -1,0 +1,476 @@
+{
+  "heroPhotoId": "tailoring-overcoat-01",
+  "heroSecondaryPhotoId": "editorial-ginkgo-01",
+  "ogSourceFile": "IMG_8683.heic",
+  "compCard": {
+    "frontId": "portrait-direct-01",
+    "backIds": [
+      "tailoring-overcoat-01",
+      "editorial-ginkgo-01",
+      "streetwear-smile-03",
+      "digital-full-front"
+    ]
+  },
+  "book": [
+    {
+      "id": "tailoring-overcoat-01",
+      "sourceFile": "IMG_8693.HEIC",
+      "category": "tailoring",
+      "featured": true,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Overcoat Silhouette I",
+        "jp": "オーバーコート・シルエット I",
+        "fr": "Silhouette Manteau I"
+      },
+      "caption": {
+        "en": "Tailoring · Tokyo Overpass, Dec 2026",
+        "jp": "テーラリング · 東京歩道橋、2026年12月",
+        "fr": "Tailoring · Passerelle Tokyo, Déc 2026"
+      },
+      "alt": {
+        "en": "Chari in a long charcoal wool overcoat descending metal stairs in Tokyo, direct gaze",
+        "jp": "東京の歩道橋階段をチャコールグレーのロングコートで下りるChariの全身写真",
+        "fr": "Chari en long manteau de laine gris anthracite descendant un escalier métallique à Tokyo, regard caméra"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "editorial-ginkgo-01",
+      "sourceFile": "IMG_8683.heic",
+      "category": "editorial",
+      "featured": true,
+      "objectPosition": "center 20%",
+      "title": {
+        "en": "Autumn Avenue",
+        "jp": "オータム・アベニュー",
+        "fr": "Avenue d'Automne"
+      },
+      "caption": {
+        "en": "Editorial · Golden Ginkgo Overpass, Tokyo",
+        "jp": "エディトリアル · 東京イチョウ並木・歩道橋",
+        "fr": "Éditorial · Passerelle & Ginkgo, Tokyo"
+      },
+      "alt": {
+        "en": "Chari wearing a black leather jacket and dark sunglasses on a Tokyo overpass lined with golden ginkgo trees",
+        "jp": "黄金色のイチョウ並木を背景に、黒レザージャケットとサングラス姿で歩道橋に立つChari",
+        "fr": "Chari en veste de cuir noir et lunettes foncées sur une passerelle de Tokyo bordée de ginkgos dorés"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "portrait-direct-01",
+      "sourceFile": "IMG_8561.HEIC",
+      "category": "portraits",
+      "featured": true,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Direct Portrait",
+        "jp": "ダイレクト・ポートレート",
+        "fr": "Portrait Face"
+      },
+      "caption": {
+        "en": "Headshot · Natural Daylight",
+        "jp": "ヘッドショット · 自然光",
+        "fr": "Portrait · Lumière naturelle"
+      },
+      "alt": {
+        "en": "Clean close-up portrait of Chari in black leather overshirt and ivory knit against a neutral brick wall",
+        "jp": "ニュートラルなレンガ壁を背景に、黒レザーシャツとアイボリーニットを着たChariの正面ポートレート",
+        "fr": "Portrait rapproché de Chari en surchemise en cuir noir et pull ivoire devant un mur de briques neutre"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "editorial-ginkgo-02",
+      "sourceFile": "IMG_8682.heic",
+      "category": "editorial",
+      "featured": false,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Bridge Profile",
+        "jp": "ブリッジ・プロファイル",
+        "fr": "Profil Passerelle"
+      },
+      "caption": {
+        "en": "Editorial · Architectural Side Profile",
+        "jp": "エディトリアル · サイドプロファイル",
+        "fr": "Éditorial · Profil architectural"
+      },
+      "alt": {
+        "en": "Sharp editorial side profile of Chari in black leather jacket overlooking a Tokyo street",
+        "jp": "東京の街並みを見下ろす歩道橋でのChariの横顔エディトリアルショット",
+        "fr": "Profil éditorial de Chari en veste de cuir noir surplombant une avenue de Tokyo"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "streetwear-leather-01",
+      "sourceFile": "IMG_8673.heic",
+      "category": "streetwear",
+      "featured": false,
+      "objectPosition": "center 16%",
+      "title": {
+        "en": "Urban Structure",
+        "jp": "アーバン・ストラクチャー",
+        "fr": "Structure Urbaine"
+      },
+      "caption": {
+        "en": "Streetwear · Leather & Knit Layering",
+        "jp": "ストリートウェア · レザー＆ニット",
+        "fr": "Streetwear · Superposition cuir & maille"
+      },
+      "alt": {
+        "en": "Mid-shot of Chari in a structured black leather overshirt and cream sweater on a Tokyo street",
+        "jp": "東京のストリートで黒レザージャケットとクリームニットを着こなすChariのミドルショット",
+        "fr": "Plan taille de Chari en veste en cuir noir et pull écru dans une rue de Tokyo"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "tailoring-overcoat-02",
+      "sourceFile": "IMG_8695.heic",
+      "category": "tailoring",
+      "featured": false,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Overcoat Silhouette II",
+        "jp": "オーバーコート・シルエット II",
+        "fr": "Silhouette Manteau II"
+      },
+      "caption": {
+        "en": "Tailoring · Motion Study",
+        "jp": "テーラリング · モーションスタディ",
+        "fr": "Tailoring · Étude de mouvement"
+      },
+      "alt": {
+        "en": "Chari striding down metal overpass stairs in a tailored grey wool overcoat looking slightly off-camera",
+        "jp": "グレーのロングウールコートで階段を歩くChariのルックブックショット",
+        "fr": "Chari descendant un escalier en manteau long gris, regard légèrement décalé"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "editorial-overpass-03",
+      "sourceFile": "IMG_8678.heic",
+      "category": "editorial",
+      "featured": false,
+      "objectPosition": "center 20%",
+      "title": {
+        "en": "Over The Shoulder",
+        "jp": "オーバー・ザ・ショルダー",
+        "fr": "Regard Épaule"
+      },
+      "caption": {
+        "en": "Editorial · Dusk Overpass",
+        "jp": "エディトリアル · 夕暮れの歩道橋",
+        "fr": "Éditorial · Fin de journée"
+      },
+      "alt": {
+        "en": "Chari leaning against a pale blue pedestrian bridge railing looking back over his shoulder",
+        "jp": "歩道橋の手すりにもたれかかり、肩越しに視線を向けるChari",
+        "fr": "Chari appuyé contre la rambarde d'une passerelle regardant par-dessus son épaule"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "streetwear-smile-03",
+      "sourceFile": "IMG_8664.heic",
+      "category": "streetwear",
+      "featured": false,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Commercial Warmth",
+        "jp": "コマーシャル・ウォームス",
+        "fr": "Expression Commerciale"
+      },
+      "caption": {
+        "en": "Commercial / Streetwear · Natural Expression",
+        "jp": "コマーシャル / ストリート · ナチュラルスマイル",
+        "fr": "Commercial / Streetwear · Sourire naturel"
+      },
+      "alt": {
+        "en": "Chari smiling warmly in black leather overshirt, ivory sweater, and dark sunglasses",
+        "jp": "黒レザージャケットとサングラスで自然な笑顔を見せるChari",
+        "fr": "Chari souriant naturellement en veste de cuir noir, pull écru et lunettes sombres"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "portrait-angle-02",
+      "sourceFile": "IMG_8572.HEIC",
+      "category": "portraits",
+      "featured": false,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Three-Quarter Study",
+        "jp": "スリークォーター・スタディ",
+        "fr": "Portrait Trois-Quarts"
+      },
+      "caption": {
+        "en": "Portrait · Unretouched Natural Light",
+        "jp": "ポートレート · 自然光スタディ",
+        "fr": "Portrait · Lumière naturelle"
+      },
+      "alt": {
+        "en": "Three-quarter editorial portrait of Chari against neutral warm-grey masonry",
+        "jp": "ニュートラルな壁面を背景にしたChariの斜めアングル・ポートレート",
+        "fr": "Portrait trois-quarts de Chari devant un mur gris pierre neutre"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "streetwear-full-04",
+      "sourceFile": "IMG_8667.heic",
+      "category": "streetwear",
+      "featured": false,
+      "objectPosition": "center 16%",
+      "title": {
+        "en": "Wide-Leg Proportion",
+        "jp": "ワイドレッグ・プロポーション",
+        "fr": "Silhouette Large"
+      },
+      "caption": {
+        "en": "Streetwear · Full-Length Lookbook",
+        "jp": "ストリートウェア · フルレングス",
+        "fr": "Streetwear · Lookbook plein pied"
+      },
+      "alt": {
+        "en": "Full-body streetwear look of Chari in black leather overshirt and wide charcoal denim on a Tokyo street",
+        "jp": "東京の路上で黒レザーとワイドデニムを着こなすChariの全身カット",
+        "fr": "Silhouette plein pied de Chari en cuir noir et jean large sur une avenue de Tokyo"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "editorial-overpass-04",
+      "sourceFile": "IMG_8679.heic",
+      "category": "editorial",
+      "featured": false,
+      "objectPosition": "center 20%",
+      "title": {
+        "en": "Perspective Line",
+        "jp": "パースペクティブ・ライン",
+        "fr": "Ligne de Fuite"
+      },
+      "caption": {
+        "en": "Editorial · Full-Body Perspective",
+        "jp": "エディトリアル · 俯瞰フルレングス",
+        "fr": "Éditorial · Perspective plein pied"
+      },
+      "alt": {
+        "en": "High-angle full-body editorial photograph of Chari standing along a Tokyo overpass walkway",
+        "jp": "歩道橋のラインに沿った俯瞰アングルで撮影したChariの全身エディトリアル",
+        "fr": "Vue plongeante plein pied de Chari sur une passerelle urbaine à Tokyo"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "streetwear-leather-02",
+      "sourceFile": "IMG_8669.heic",
+      "category": "streetwear",
+      "featured": false,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Monochrome Layer",
+        "jp": "モノクローム・レイヤー",
+        "fr": "Superposition Monochrome"
+      },
+      "caption": {
+        "en": "Streetwear · Relaxed Attitude",
+        "jp": "ストリートウェア · リラックスポーズ",
+        "fr": "Streetwear · Attitude décontractée"
+      },
+      "alt": {
+        "en": "Chari in black leather jacket and cream knit sweater with hands in pockets",
+        "jp": "ポケットに手を入れリラックスした佇まいのChari",
+        "fr": "Chari en veste en cuir noir et maille ivoire, mains dans les poches"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "editorial-overpass-05",
+      "sourceFile": "IMG_8680.heic",
+      "category": "portraits",
+      "featured": false,
+      "objectPosition": "center 18%",
+      "title": {
+        "en": "Evening Gaze",
+        "jp": "イブニング・ゲイズ",
+        "fr": "Regard Urbain"
+      },
+      "caption": {
+        "en": "Portrait · Editorial Mid-Shot",
+        "jp": "ポートレート · ミドルショット",
+        "fr": "Portrait · Plan américain"
+      },
+      "alt": {
+        "en": "Editorial mid-shot of Chari leaning forward on a bridge railing looking directly into the lens",
+        "jp": "歩道橋の手すりに身を乗り出しカメラを見据えるChariのミドルショット",
+        "fr": "Plan américain de Chari appuyé sur la passerelle, regard droit vers l'objectif"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "streetwear-wall-05",
+      "sourceFile": "IMG_8671.heic",
+      "category": "streetwear",
+      "featured": false,
+      "objectPosition": "center 14%",
+      "title": {
+        "en": "Vertical Silhouette",
+        "jp": "バーティカル・シルエット",
+        "fr": "Ligne Verticale"
+      },
+      "caption": {
+        "en": "Streetwear · Full-Length Outerwear",
+        "jp": "ストリートウェア · アウター全身",
+        "fr": "Streetwear · Plein pied veste cuir"
+      },
+      "alt": {
+        "en": "Full-length vertical portrait of Chari in leather jacket, cream sweater, and wide black jeans",
+        "jp": "レザージャケットとワイドパンツの縦長フルレングスシルエット",
+        "fr": "Portrait plein pied vertical de Chari en veste cuir, pull écru et denim noir large"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    }
+  ],
+  "digitals": [
+    {
+      "id": "digital-headshot",
+      "sourceFile": "IMG_8568.HEIC",
+      "angle": {
+        "en": "01 · Neutral Headshot",
+        "jp": "01 · 正面ヘッドショット",
+        "fr": "01 · Portrait Neutre"
+      },
+      "objectPosition": "center 18%",
+      "alt": {
+        "en": "Unretouched neutral headshot digital of Chari in natural daylight",
+        "jp": "自然光・無加工の正面ヘッドショットデジタル写真",
+        "fr": "Digital portrait neutre sans retouche de Chari en lumière naturelle"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "digital-full-front",
+      "sourceFile": "IMG_8634.HEIC",
+      "angle": {
+        "en": "02 · Full Length Front",
+        "jp": "02 · 全身 正面",
+        "fr": "02 · Plein Pied Face"
+      },
+      "objectPosition": "center 12%",
+      "alt": {
+        "en": "Full-body front agency digital of Chari in cream knit and black trousers against a neutral wall",
+        "jp": "ニュートラル壁前での全身正面デジタル写真",
+        "fr": "Digital plein pied de face de Chari devant un mur neutre"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "digital-full-profile",
+      "sourceFile": "IMG_8617.HEIC",
+      "angle": {
+        "en": "03 · Full Length 90° Profile",
+        "jp": "03 · 全身 90度サイド",
+        "fr": "03 · Plein Pied Profil 90°"
+      },
+      "objectPosition": "center 12%",
+      "alt": {
+        "en": "Full-body 90-degree side profile agency digital of Chari",
+        "jp": "90度横向きの全身プロファイルデジタル写真",
+        "fr": "Digital plein pied profil 90 degrés de Chari"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "digital-full-three-quarter",
+      "sourceFile": "IMG_8632.HEIC",
+      "angle": {
+        "en": "04 · Full Length 3/4 Angle",
+        "jp": "04 · 全身 斜め（3/4）",
+        "fr": "04 · Plein Pied 3/4"
+      },
+      "objectPosition": "center 12%",
+      "alt": {
+        "en": "Full-body three-quarter angle agency digital of Chari",
+        "jp": "斜め45度アングルの全身デジタル写真",
+        "fr": "Digital plein pied trois-quarts de Chari"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "digital-full-back",
+      "sourceFile": "IMG_8625.HEIC",
+      "angle": {
+        "en": "05 · Full Length Back",
+        "jp": "05 · 全身 背面",
+        "fr": "05 · Plein Pied Dos"
+      },
+      "objectPosition": "center 12%",
+      "alt": {
+        "en": "Full-body back view agency digital of Chari showing clean posture",
+        "jp": "姿勢とシルエットが確認できる背面全身デジタル写真",
+        "fr": "Digital plein pied de dos de Chari"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    },
+    {
+      "id": "digital-natural-pose",
+      "sourceFile": "IMG_8646.HEIC",
+      "angle": {
+        "en": "06 · Natural Movement",
+        "jp": "06 · ナチュラルポーズ",
+        "fr": "06 · Attitude Naturelle"
+      },
+      "objectPosition": "center 12%",
+      "alt": {
+        "en": "Relaxed natural full-body pose digital of Chari",
+        "jp": "自然な動きを取り入れた全身ナチュラルポーズデジタル写真",
+        "fr": "Digital plein pied attitude naturelle de Chari"
+      },
+      "width": 1200,
+      "height": 1600,
+      "aspectRatio": 0.75
+    }
+  ]
+}

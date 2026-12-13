@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chari — Model Portfolio</title>
+  <meta name="description" content="Official modeling portfolio of Chari (188 cm / 6'2&quot;). Editorial, tailoring, streetwear, agency digitals, JP & EU measurements, and downloadable Comp Card.">
+  <meta name="author" content="Chari">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#FAF9F6">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io https://api.web3forms.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formspree.io https://api.web3forms.com mailto:">
+
+  <!-- Open Graph / Social Sharing Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chari-san.github.io/chari-portfolio/">
+  <meta property="og:title" content="Chari — Model Portfolio">
+  <meta property="og:description" content="188 cm / 6'2&quot; Fashion Model · Editorial, Tailoring & Commercial · Book, Digitals & Comp Card.">
+  <meta property="og:image" content="https://chari-san.github.io/chari-portfolio/assets/photos/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Chari — Model Portfolio">
+  <meta name="twitter:description" content="188 cm / 6'2&quot; Fashion Model · Book, Digitals, JP/EU Specs & Comp Card.">
+  <meta name="twitter:image" content="https://chari-san.github.io/chari-portfolio/assets/photos/og-cover.jpg">
+
+  <!-- Minimal Editorial SVG Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23111110'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF9F6' font-family='Georgia,serif' font-size='32'%3EC%3C/text%3E%3C/svg%3E">
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Mono:wght@400;500&family=Inter:wght@300;400;500;600&family=Noto+Sans+JP:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- Subtle Draft Notice Ribbon (controlled via data/profile.json -> draftNotice.showPlaceholderBadge) -->
+  <div id="draft-ribbon" class="draft-ribbon" role="status" hidden>
+    <div class="container draft-ribbon-inner">
+      <p id="draft-ribbon-text"></p>
+      <button type="button" id="draft-ribbon-dismiss" class="draft-ribbon-close" aria-label="Dismiss notice">×</button>
+    </div>
+  </div>
+
+  <!-- Minimal Sticky Editorial Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Chari — Home">
+        <span class="brand-name">Chari</span>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary Navigation">
+        <a href="#book" class="nav-link" data-i18n="nav.book">Book</a>
+        <a href="#digitals" class="nav-link" data-i18n="nav.digitals">Digitals</a>
+        <a href="#measurements" class="nav-link" data-i18n="nav.measurements">Specs</a>
+        <a href="#comp-card" class="nav-link" data-i18n="nav.compCard">Comp Card</a>
+        <a href="#about" class="nav-link" data-i18n="nav.about">Profile</a>
+        <a href="#contact" class="nav-link nav-link--cta" data-i18n="nav.contact">Booking</a>
+      </nav>
+
+      <div class="header-utilities">
+        <div class="lang-switcher" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="jp" aria-pressed="false">日本語</button>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false">FR</button>
+        </div>
+
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Toggle menu">
+          <span class="menu-bar"></span>
+          <span class="menu-bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#book" class="mobile-nav-link" data-i18n="nav.book">Book</a>
+        <a href="#digitals" class="mobile-nav-link" data-i18n="nav.digitals">Digitals</a>
+        <a href="#measurements" class="mobile-nav-link" data-i18n="nav.measurements">Specs</a>
+        <a href="#comp-card" class="mobile-nav-link" data-i18n="nav.compCard">Comp Card</a>
+        <a href="#about" class="mobile-nav-link" data-i18n="nav.about">Profile</a>
+        <a href="#contact" class="mobile-nav-link" data-i18n="nav.contact">Booking</a>
+      </nav>
+    </div>
+
+    <!-- Scroll Progress Hairline -->
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-bar" id="scroll-progress-bar"></div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =====================================================================
+         HERO — Full-Height Editorial Cover
+         ===================================================================== -->
+    <section class="hero" id="top" aria-label="Introduction">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="hero.eyebrow">Model Portfolio</p>
+          <h1 class="hero-title">Chari</h1>
+          <p class="hero-tagline" id="hero-tagline"></p>
+
+          <dl class="hero-quick-specs" aria-label="Key Specs">
+            <div class="hero-spec-item">
+              <dt data-i18n="hero.heightLabel">Height</dt>
+              <dd id="hero-height" class="mono-num">188 cm · 6'2"</dd>
+            </div>
+            <div class="hero-spec-item">
+              <dt data-i18n="stats.shoes">Shoes</dt>
+              <dd id="hero-shoes" class="mono-num">28.5 cm JP · 44 EU</dd>
+            </div>
+            <div class="hero-spec-item">
+              <dt data-i18n="hero.baseLabel">Based in</dt>
+              <dd id="hero-base">Tokyo, Japan</dd>
+            </div>
+          </dl>
+
+          <div class="hero-actions">
+            <a href="#book" class="btn btn-primary" data-i18n="hero.ctaBook">View Book</a>
+            <a href="#comp-card" class="btn btn-outline" data-i18n="hero.ctaCompCard">Comp Card PDF</a>
+            <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">Book / Inquire</a>
+          </div>
+
+          <p class="hero-status" id="hero-status"></p>
+        </div>
+
+        <div class="hero-visuals">
+          <figure class="hero-frame hero-frame--main" id="hero-primary-frame">
+            <!-- Populated by js/app.js -->
+          </figure>
+          <figure class="hero-frame hero-frame--accent" id="hero-secondary-frame">
+            <!-- Populated by js/app.js -->
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         MEASUREMENTS — JP / EU & US / UK Agency Spec Sheet
+         ===================================================================== -->
+    <section class="stats-strip section-bordered" id="measurements" aria-labelledby="measurements-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div>
+            <p class="eyebrow" data-i18n="stats.sectionEyebrow">Model Specifications · JP &amp; EU Standards</p>
+            <h2 class="section-title" id="measurements-heading" data-i18n="stats.sectionTitle">Measurements</h2>
+          </div>
+
+          <div class="unit-toggle" role="group" aria-label="Measurement Standard">
+            <button type="button" class="unit-btn is-active" data-unit="jpeu" aria-pressed="true" data-i18n="stats.unitJpEu">JP / EU (CM)</button>
+            <button type="button" class="unit-btn" data-unit="usuk" aria-pressed="false" data-i18n="stats.unitUsUk">US / UK (IN)</button>
+          </div>
+        </div>
+
+        <dl class="specs-grid" id="specs-grid">
+          <!-- Populated dynamically by js/app.js -->
+        </dl>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         BOOK — Curated Editorial Portfolio Gallery
+         ===================================================================== -->
+    <section class="book-section section-bordered" id="book" aria-labelledby="book-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="book.eyebrow">Curated Selection</p>
+            <h2 class="section-title" id="book-heading" data-i18n="book.title">Book</h2>
+            <p class="section-subtitle" data-i18n="book.subtitle"></p>
+          </div>
+          <p class="gallery-counter mono-num" id="book-counter" aria-live="polite"></p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Portfolio Categories" id="book-filters">
+          <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-filter="all" data-i18n="book.filters.all">All</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="editorial" data-i18n="book.filters.editorial">Editorial</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="tailoring" data-i18n="book.filters.tailoring">Tailoring</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="streetwear" data-i18n="book.filters.streetwear">Streetwear</button>
+          <button type="button" class="filter-btn" role="tab" aria-selected="false" data-filter="portraits" data-i18n="book.filters.portraits">Portraits</button>
+        </div>
+
+        <div class="book-grid" id="book-grid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         DIGITALS / POLAROIDS — Dedicated Agency Evaluation Set
+         ===================================================================== -->
+    <section class="digitals-section section-bordered" id="digitals" aria-labelledby="digitals-heading">
+      <div class="container">
+        <div class="section-header section-header--split">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="digitals.eyebrow">Agency Standard · Unretouched</p>
+            <h2 class="section-title" id="digitals-heading" data-i18n="digitals.title">Digitals &amp; Polaroids</h2>
+            <p class="section-subtitle" data-i18n="digitals.subtitle"></p>
+          </div>
+          <div class="digitals-meta">
+            <span class="digitals-meta-label" data-i18n="digitals.updatedLabel">Updated:</span>
+            <span class="mono-num" id="digitals-date">December 2026</span>
+          </div>
+        </div>
+
+        <div class="digitals-grid" id="digitals-grid">
+          <!-- Populated dynamically by js/app.js -->
+        </div>
+        <p class="digitals-note" data-i18n="digitals.viewNote">Select any frame to inspect full screen.</p>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         COMP CARD (SEDCARD) — Interactive Preview & 1-Click PDF Print
+         ===================================================================== -->
+    <section class="compcard-section section-bordered" id="comp-card" aria-labelledby="compcard-heading">
+      <div class="container">
+        <div class="section-header section-header--split compcard-section-header">
+          <div class="section-header-copy">
+            <p class="eyebrow" data-i18n="compCard.eyebrow">Composite Card · Agency Format</p>
+            <h2 class="section-title" id="compcard-heading" data-i18n="compCard.title">Comp Card</h2>
+            <p class="section-subtitle" data-i18n="compCard.subtitle"></p>
+          </div>
+          <div class="compcard-controls">
+            <button type="button" class="btn btn-primary" id="print-compcard-btn" data-i18n="compCard.printBtn">Download / Print PDF</button>
+          </div>
+        </div>
+
+        <article class="compcard-sheet" aria-label="Composite Card">
+          <!-- Front -->
+          <div class="compcard-front">
+            <span class="compcard-side-tag" data-i18n="compCard.frontLabel">Front</span>
+            <figure class="compcard-front-photo" id="compcard-front-photo">
+              <!-- Populated by js/app.js -->
+            </figure>
+            <div class="compcard-front-footer">
+              <h3 class="compcard-name">Chari</h3>
+              <p class="compcard-sub mono-num" id="compcard-sub"></p>
+            </div>
+          </div>
+
+          <!-- Back -->
+          <div class="compcard-back">
+            <span class="compcard-side-tag" data-i18n="compCard.backLabel">Back</span>
+            <div class="compcard-back-grid" id="compcard-back-grid">
+              <!-- Populated by js/app.js -->
+            </div>
+            <div class="compcard-stats-table" id="compcard-stats">
+              <!-- Populated by js/app.js -->
+            </div>
+            <div class="compcard-contact-footer">
+              <p class="compcard-contact-heading" data-i18n="compCard.bookingLabel">Booking &amp; Representation</p>
+              <p class="compcard-contact-line mono-num" id="compcard-contact-line"></p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         ABOUT & MOBILITY
+         ===================================================================== -->
+    <section class="about-section section-bordered" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+        <div class="about-lead">
+          <p class="eyebrow" data-i18n="about.eyebrow">Profile &amp; Mobility</p>
+          <h2 class="section-title" id="about-heading" data-i18n="about.title">About</h2>
+          <p class="about-bio" id="about-bio"></p>
+        </div>
+
+        <div class="about-details">
+          <div class="about-block">
+            <h3 class="about-label" data-i18n="about.representationLabel">Status</h3>
+            <p class="about-value" id="about-representation"></p>
+          </div>
+          <div class="about-block">
+            <h3 class="about-label" data-i18n="about.mobilityLabel">Availability</h3>
+            <p class="about-value" id="about-mobility"></p>
+          </div>
+          <div class="about-block">
+            <h3 class="about-label" data-i18n="about.languagesLabel">Languages</h3>
+            <ul class="about-list" id="about-languages"></ul>
+          </div>
+          <div class="about-block">
+            <h3 class="about-label" data-i18n="about.specialtiesLabel">Categories</h3>
+            <ul class="about-tags" id="about-specialties"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CONTACT / BOOKING
+         ===================================================================== -->
+    <section class="contact-section section-bordered" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <p class="eyebrow" data-i18n="contact.eyebrow">Agencies · Brands · Direct</p>
+          <h2 class="section-title" id="contact-heading" data-i18n="contact.title">Booking &amp; Inquiries</h2>
+          <p class="section-subtitle" data-i18n="contact.subtitle"></p>
+
+          <div class="contact-direct-card">
+            <p class="contact-card-label" data-i18n="contact.directEmailLabel">Direct Email</p>
+            <p class="contact-email mono-num" id="obfuscated-email" aria-live="polite"></p>
+            <div class="contact-direct-actions">
+              <button type="button" class="btn btn-outline btn-sm" id="copy-email-btn" data-i18n="contact.copyEmailBtn">Copy email</button>
+              <a href="#contact" class="btn btn-ghost btn-sm" id="mailto-direct-link" data-i18n="contact.openMailBtn">Compose email</a>
+            </div>
+          </div>
+
+          <div class="contact-social">
+            <p class="contact-card-label" data-i18n="contact.socialLabel">Social</p>
+            <a href="#" id="instagram-link" class="social-link mono-num" target="_blank" rel="noopener noreferrer">@chari.model</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="booking-form" novalidate>
+          <!-- Anti-spam honeypot (hidden from humans) -->
+          <div class="hp-field" aria-hidden="true">
+            <label for="company-website">Website</label>
+            <input type="text" id="company-website" name="_gotcha" tabindex="-1" autocomplete="off">
+          </div>
+
+          <div class="form-field">
+            <label for="inquiry-type" data-i18n="contact.form.inquiryType">Inquiry Type</label>
+            <select id="inquiry-type" name="inquiryType" required></select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label for="sender-name" data-i18n="contact.form.name">Name / Agency / Brand</label>
+              <input type="text" id="sender-name" name="name" required maxlength="120" autocomplete="organization">
+            </div>
+
+            <div class="form-field">
+              <label for="sender-email" data-i18n="contact.form.email">Work Email</label>
+              <input type="email" id="sender-email" name="email" required maxlength="160" autocomplete="email">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="shoot-dates" data-i18n="contact.form.dates">Estimated Dates &amp; Location (optional)</label>
+            <input type="text" id="shoot-dates" name="dates" maxlength="160">
+          </div>
+
+          <div class="form-field">
+            <label for="project-message" data-i18n="contact.form.message">Project Details</label>
+            <textarea id="project-message" name="message" rows="5" required maxlength="2000"></textarea>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" id="form-submit-btn" data-i18n="contact.form.submit">Prepare Inquiry</button>
+            <p class="form-privacy" data-i18n="contact.form.privacyNote"></p>
+          </div>
+
+          <div class="form-result" id="form-result" role="status" aria-live="polite" hidden>
+            <h3 class="form-result-title" id="form-result-title"></h3>
+            <p class="form-result-body" id="form-result-body"></p>
+            <pre class="form-result-summary mono-num" id="form-result-summary"></pre>
+            <button type="button" class="btn btn-outline btn-sm" id="copy-summary-btn" data-i18n="contact.form.copySummaryBtn">Copy message</button>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimal Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p class="footer-brand">Chari · <span id="footer-year">2026</span>. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <p class="footer-note" data-i18n="footer.privacy">Optimized web imagery stripped of EXIF/GPS metadata.</p>
+      </div>
+
+      <button type="button" class="footer-back-top" id="footer-back-top" aria-label="Back to top">
+        <span data-i18n="footer.backToTop">Back to top</span>
+        <span class="footer-back-top-arrow" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 19V5"></path>
+            <path d="M6 11l6-6 6 6"></path>
+          </svg>
+        </span>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Floating Back-to-Top Arrow with Scroll Progress Ring -->
+  <button type="button" class="back-to-top-fab" id="back-to-top-fab" aria-label="Back to top">
+    <svg class="back-to-top-ring" viewBox="0 0 48 48" aria-hidden="true">
+      <circle class="ring-track" cx="24" cy="24" r="21"></circle>
+      <circle class="ring-progress" id="back-to-top-ring-progress" cx="24" cy="24" r="21"></circle>
+    </svg>
+    <span class="back-to-top-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 19V5"></path>
+        <path d="M6 11l6-6 6 6"></path>
+      </svg>
+    </span>
+  </button>
+
+  <!-- Full-Screen Accessible Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" hidden>
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-shell">
+      <header class="lightbox-bar">
+        <span class="lightbox-counter mono-num" id="lightbox-counter">01 / 14</span>
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">
+          <span aria-hidden="true">×</span>
+        </button>
+      </header>
+
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Previous image">
+          <span aria-hidden="true">←</span>
+        </button>
+        <figure class="lightbox-figure">
+          <img id="lightbox-img" src="" alt="">
+          <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+        </figure>
+        <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Next image">
+          <span aria-hidden="true">→</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Live Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

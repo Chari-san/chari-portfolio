@@ -1,0 +1,121 @@
+/* ==========================================================================
+   Print Stylesheet — Agency-Standard 1-Page Comp Card (Sedcard PDF)
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111110 !important;
+    font-size: 10pt !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  /* Hide everything except the Comp Card print sheet */
+  .site-header,
+  .draft-ribbon,
+  .hero,
+  .stats-strip,
+  .book-section,
+  .digitals-section,
+  .about-section,
+  .contact-section,
+  .site-footer,
+  .lightbox,
+  .compcard-controls,
+  .compcard-section-header,
+  .skip-link,
+  .toast,
+  .back-to-top-fab,
+  .scroll-progress-track {
+    display: none !important;
+  }
+
+  .compcard-section {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    background: #ffffff !important;
+  }
+
+  .compcard-section .container {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .compcard-sheet {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 8mm !important;
+    border: 0.5pt solid #d4d1ca !important;
+    padding: 8mm !important;
+    background: #ffffff !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .compcard-front {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: space-between !important;
+  }
+
+  .compcard-front-photo {
+    aspect-ratio: 3 / 4 !important;
+    max-height: 155mm !important;
+  }
+
+  .compcard-front-photo img,
+  .compcard-back-grid img {
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .compcard-back-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr !important;
+    gap: 3mm !important;
+  }
+
+  .compcard-back-grid figure {
+    aspect-ratio: 3 / 4 !important;
+  }
+
+  .compcard-stats-table {
+    margin-top: 4mm !important;
+    padding-top: 3mm !important;
+    border-top: 0.5pt solid #111110 !important;
+  }
+
+  .compcard-name {
+    font-size: 24pt !important;
+    letter-spacing: 0.08em !important;
+  }
+
+  .compcard-contact-line {
+    font-size: 8.5pt !important;
+    color: #333330 !important;
+  }
+}

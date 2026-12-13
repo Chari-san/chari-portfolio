@@ -1,0 +1,145 @@
+{
+  "defaultLanguage": "en",
+  "name": {
+    "stage": "Chari",
+    "display": "Chari",
+    "monogram": "C"
+  },
+  "tagline": {
+    "en": "Fashion Model · Editorial, Tailoring & Commercial",
+    "jp": "ファッションモデル · エディトリアル / テーラリング / コマーシャル",
+    "fr": "Mannequin · Éditorial, Tailoring & Commercial"
+  },
+  "status": {
+    "available": true,
+    "representation": {
+      "en": "Independent · Open to Agency Representation & Direct Bookings",
+      "jp": "フリーランス · 事務所所属・ダイレクトブッキング受付中",
+      "fr": "Indépendant · Ouvert aux agences & bookings directs"
+    }
+  },
+  "location": {
+    "base": {
+      "en": "Tokyo, Japan",
+      "jp": "東京・日本",
+      "fr": "Tokyo, Japon"
+    },
+    "mobility": {
+      "en": "Based in Tokyo, Japan. Available for castings, editorials, lookbooks, runway, and commercial bookings across Tokyo and Japan.",
+      "jp": "東京を拠点に活動。東京および日本全国のキャスティング、エディトリアル、ルックブック、ランウェイ、広告撮影に対応可能です。",
+      "fr": "Basé à Tokyo, au Japon. Disponible pour castings, éditoriaux, lookbooks, défilés et campagnes commerciales à Tokyo et partout au Japon."
+    }
+  },
+  "visibility": {
+    "showMeasurements": true,
+    "showDigitals": true,
+    "showCompCard": true,
+    "showBookingForm": true,
+    "measurements": {
+      "height": true,
+      "chest": true,
+      "waist": true,
+      "hips": true,
+      "inseam": true,
+      "suit": true,
+      "top": true,
+      "pants": true,
+      "shoes": true,
+      "hairEyes": true
+    }
+  },
+  "measurements": {
+    "_note": "Height (188 cm) is confirmed. Other measurements are realistic V1 placeholders in Japanese (JP) & European (EU) standards — edit or hide any field from Chari Admin Studio.",
+    "heightCm": 188,
+    "chestCm": 96,
+    "waistCm": 77,
+    "hipsCm": 94,
+    "inseamCm": 86,
+    "suitJp": "XL (Y7)",
+    "suitEu": "48 / 50",
+    "suitUs": "38–40L",
+    "topJp": "XL",
+    "topEu": "L",
+    "topUs": "L",
+    "pantsJp": "L (78–80)",
+    "pantsEu": "48",
+    "pantsUs": "30–31",
+    "shoesJp": "28.5 cm",
+    "shoesEu": "44",
+    "shoesUs": "10.5 US / 9.5 UK",
+    "hair": {
+      "en": "Black",
+      "jp": "ブラック",
+      "fr": "Noirs"
+    },
+    "eyes": {
+      "en": "Dark Brown",
+      "jp": "ダークブラウン",
+      "fr": "Marrons foncés"
+    }
+  },
+  "bio": {
+    "en": "188 cm (6'2\") Tokyo-based fashion model working across editorial, contemporary tailoring, streetwear, and commercial campaigns. Comfortable in both studio and urban on-location shoots, bringing a composed, architectural presence tailored to refined art direction.",
+    "jp": "東京を拠点とする身長188cmのファッションモデル。エディトリアル、コンテンポラリー・テーラリング、ストリートウェア、コマーシャル分野で活動。スタジオ撮影からロケーション撮影まで柔軟に対応し、洗練されたディレクションに応える構築的で静謐な表現力を強みとしています。",
+    "fr": "Mannequin de 1,88 m basé à Tokyo, évoluant entre l'éditorial mode, le tailoring contemporain, le streetwear et les campagnes commerciales. À l'aise en studio comme en extérieur urbain, j'apporte une présence sobre et structurée aux directions artistiques exigeantes."
+  },
+  "languages": {
+    "en": [
+      "English (C1 · Fluent)",
+      "French (Native / Fluent)"
+    ],
+    "jp": [
+      "英語（ビジネスレベル C1）",
+      "フランス語（ネイティブ・流暢）"
+    ],
+    "fr": [
+      "Anglais (C1 · Courant)",
+      "Français (Natif / Courant)"
+    ]
+  },
+  "specialties": {
+    "en": [
+      "Fashion Editorial",
+      "Luxury & Tailoring",
+      "Streetwear",
+      "Lookbook & E-commerce",
+      "Commercial Campaigns",
+      "Runway"
+    ],
+    "jp": [
+      "エディトリアル",
+      "テーラリング・ラグジュアリー",
+      "ストリートウェア",
+      "ルックブック / EC",
+      "広告・コマーシャル",
+      "ランウェイ"
+    ],
+    "fr": [
+      "Éditorial Mode",
+      "Tailoring & Luxe",
+      "Streetwear",
+      "Lookbook & E-commerce",
+      "Campagnes Commerciales",
+      "Défilé / Runway"
+    ]
+  },
+  "digitalsUpdated": {
+    "en": "December 2026",
+    "jp": "2026年12月",
+    "fr": "Décembre 2026"
+  },
+  "contact": {
+    "emailUser": "charlesnsenga2304",
+    "emailDomain": "gmail.com",
+    "formEndpoint": "",
+    "instagramHandle": "@chari.model",
+    "instagramUrl": "https://instagram.com/",
+    "websiteDisplay": "chari-san.github.io/chari-portfolio"
+  },
+  "draftNotice": {
+    "showPlaceholderBadge": true,
+    "en": "V1 Preview — Confirmed height (188 cm / 6'2\"). Other JP/EU measurements are temporary placeholders pending final confirmation.",
+    "jp": "V1プレビュー — 身長（188cm）のみ確定済み。その他の日本・欧州サイズは仮データ（後日更新予定）です。",
+    "fr": "Aperçu V1 — Taille confirmée (188 cm). Les autres mensurations JP/EU sont temporaires en attente de tes chiffres exacts."
+  }
+}
