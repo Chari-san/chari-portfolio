@@ -13,9 +13,9 @@
   "status": {
     "available": true,
     "representation": {
-      "en": "Independent · Open to Agency Representation & Direct Bookings",
-      "jp": "フリーランス · 事務所所属・ダイレクトブッキング受付中",
-      "fr": "Indépendant · Ouvert aux agences & bookings directs"
+      "en": "Registered with EZM Pros (Tokyo) · Open to direct bookings",
+      "jp": "EZM Pros（東京）登録 · ダイレクトブッキング受付中",
+      "fr": "Inscrit chez EZM Pros (Tokyo) · Ouvert aux bookings directs"
     }
   },
   "location": {
@@ -25,9 +25,9 @@
       "fr": "Tokyo, Japon"
     },
     "mobility": {
-      "en": "Based in Tokyo, Japan. Available for castings, editorials, lookbooks, runway, and commercial bookings across Tokyo and Japan.",
-      "jp": "東京を拠点に活動。東京および日本全国のキャスティング、エディトリアル、ルックブック、ランウェイ、広告撮影に対応可能です。",
-      "fr": "Basé à Tokyo, au Japon. Disponible pour castings, éditoriaux, lookbooks, défilés et campagnes commerciales à Tokyo et partout au Japon."
+      "en": "Based in Tokyo, Japan. Available on Saturdays, evenings, and full-time during long school holidays for castings, editorials, lookbooks, runway, and commercial bookings across Tokyo and Japan.",
+      "jp": "東京を拠点に活動。土曜日・夜間、および学校の長期休暇期間はフルタイムで稼働可能。東京および日本全国のキャスティング、エディトリアル、ルックブック、ランウェイ、広告撮影に対応可能です。",
+      "fr": "Basé à Tokyo, au Japon. Disponible les samedis, en soirée et à temps plein pendant les longues vacances scolaires pour castings, éditoriaux, lookbooks, défilés et campagnes commerciales à Tokyo et partout au Japon."
     }
   },
   "visibility": {
@@ -64,9 +64,9 @@
     "pantsJp": "L (78–80)",
     "pantsEu": "48",
     "pantsUs": "30–31",
-    "shoesJp": "28.5 cm",
-    "shoesEu": "44",
-    "shoesUs": "10.5 US / 9.5 UK",
+    "shoesJp": "28 cm",
+    "shoesEu": "43",
+    "shoesUs": "10 US / 9.5 UK",
     "hair": {
       "en": "Black",
       "jp": "ブラック",
@@ -86,15 +86,21 @@
   "languages": {
     "en": [
       "English (C1 · Fluent)",
-      "French (Native / Fluent)"
+      "French (Native / Fluent)",
+      "Japanese (Conversational · Above JLPT N3)",
+      "Lingala (Fluent)"
     ],
     "jp": [
       "英語（ビジネスレベル C1）",
-      "フランス語（ネイティブ・流暢）"
+      "フランス語（ネイティブ・流暢）",
+      "日本語（日常会話レベル・JLPT N3以上）",
+      "リンガラ語（流暢）"
     ],
     "fr": [
       "Anglais (C1 · Courant)",
-      "Français (Natif / Courant)"
+      "Français (Natif / Courant)",
+      "Japonais (Conversationnel · Supérieur au JLPT N3)",
+      "Lingala (Courant)"
     ]
   },
   "specialties": {
@@ -132,8 +138,8 @@
     "emailUser": "charlesnsenga2304",
     "emailDomain": "gmail.com",
     "formEndpoint": "",
-    "instagramHandle": "@chari.model",
-    "instagramUrl": "https://instagram.com/",
+    "instagramHandle": "@nnmcharles23",
+    "instagramUrl": "https://instagram.com/nnmcharles23",
     "websiteDisplay": "chari-san.github.io/chari-portfolio"
   },
   "draftNotice": {
